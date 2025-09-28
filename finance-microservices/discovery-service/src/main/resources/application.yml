@@ -1,2 +1,11 @@
+spring:
+  application:
+    name: discovery-service
+
 server:
     port: 8761
+
+eureka:
+  client:
+    register-with-eureka: false   # prevent self-registration
+    fetch-registry: false
